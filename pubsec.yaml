@@ -1,0 +1,7 @@
+flutter pub add image_picker
+flutter pub add image_collage_widget
+flutter pub add screenshot
+flutter pub add pdf
+flutter pub add path_provider
+flutter pub add open_file_plus
+flutter pub add permission_handler
